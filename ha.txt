@@ -1,0 +1,14 @@
+wp-content/themes/semplice4/assets/js/admin.php		  1
+prayer_intentions.php  		      1
+wp-content/plugins/members/members.php        1
+file1.php		      1
+wp-includes/feed-atom-url.php		1
+wp-includes/PHPMailer/8Znj0U.php	1
+wp-admin/css/archivey.php		1
+wp-content/plugins/js_composer/include/templates/shortcodes/lock.php	1
+wp-includes/css/dist/widgets/about.php	  1
+3PJcpMFsD8B.phphttp://www.juristu.fr/wp-admin/js/widgets/	1
+wp-includes/blocks/wp-conflg.php	1
+wp-includes/pomo/moon.php	      1
+wp-includes/taxonomy-exception.php	    1
+wp-admin/css/404.php	
